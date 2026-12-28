@@ -1,90 +1,53 @@
-<div align="center">
+![Muhammad Ayaz. I fix, build and run software. Open-source maintenance, cloud and DevOps, AI agents.](banner.png)
 
-# Muhammad Ayaz
+## Hire me
 
-### I build AI agents and the cloud infrastructure they run on.
+**Email [ayaz@code-kab.com](mailto:ayaz@code-kab.com)** with what you need. A link to the repository or issue is enough to start.
 
-**Cloud & DevOps Engineer | Full-Stack (Node.js, Next.js, Python) | AI Agents & LLM Apps | Founder, CodeKab | Open to remote**
+[Download my CV (PDF)](Muhammad_Ayaz_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/ayazai) · [code-kab.com](https://code-kab.com)
 
-Islamabad, Pakistan
+| You need | I can |
+| --- | --- |
+| **Someone to maintain your project** | Work through the issue list, fix bugs, add tests, review pull requests and handle dependency updates |
+| **A bug fixed** | Reproduce it, find the cause and send a small fix with a test that fails without it |
+| **Cloud and DevOps** | Set up and run AWS, Terraform, Docker, Kubernetes and CI/CD, with monitoring and alerts |
+| **An AI agent** | Build it in Python or Node.js, with the important decisions in tested code instead of left to the model |
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ayazai-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayazai)
-[![CodeKab](https://img.shields.io/badge/CodeKab-code--kab.com-111827?style=for-the-badge)](https://code-kab.com)
-[![Credly](https://img.shields.io/badge/Credly-AWS%20Skill%20Builder%20badges-FF6A00?style=for-the-badge)](https://www.credly.com/users/muhammad-ayaz.dac8b06b)
+Open to remote work. Based in Islamabad, Pakistan (UTC+5).
 
-</div>
+## Fixes merged into projects people use
 
-I founded [CodeKab](https://code-kab.com), an AI and automation studio in Islamabad. I'm a Full Stack Engineer at WiseNext Consultants, and I previously was Technical Team Lead & AWS DevOps at Humanbrand AI (Jun 2025 – Sep 2026). I graduated with a BSCS from UIIT, PMAS Arid Agriculture University Rawalpindi (2016–2020).
+| Project | What I fixed |
+| --- | --- |
+| [**Mongoose**](https://github.com/Automattic/mongoose)<br>MongoDB library for Node.js | Updates failed when an array filter started with `$nor` ([#16976](https://github.com/Automattic/mongoose/pull/16976)) |
+| [**FormatJS**](https://github.com/formatjs/formatjs)<br>Home of react-intl | The hour disappeared from some times on 24-hour clocks ([#8646](https://github.com/formatjs/formatjs/pull/8646))<br>Time ranges within one day showed the date twice ([#8647](https://github.com/formatjs/formatjs/pull/8647))<br>Lint rules missed mistakes in some translated messages, or misread plurals ([#8659](https://github.com/formatjs/formatjs/pull/8659), [#8662](https://github.com/formatjs/formatjs/pull/8662), [#8663](https://github.com/formatjs/formatjs/pull/8663)) |
+| [**VictoriaMetrics**](https://github.com/VictoriaMetrics/helm-charts)<br>Helm charts for Kubernetes | The log collector ignored the service account name you set ([#3420](https://github.com/VictoriaMetrics/helm-charts/pull/3420))<br>Extra labels on disruption budgets were ignored ([#3421](https://github.com/VictoriaMetrics/helm-charts/pull/3421)) |
 
-The short version: I run the servers, I write the pipelines, and I ship with agents.
+[See every merged fix](https://github.com/search?q=author%3AAyazAI+is%3Apr+is%3Amerged+-user%3AAyazAI&type=pullrequests) · [See fixes waiting for review](https://github.com/search?q=author%3AAyazAI+is%3Apr+is%3Aopen+-user%3AAyazAI&type=pullrequests)
 
 ## Experience
 
-- **Full Stack Engineer**, WiseNext Consultants — current
-- **Technical Team Lead & AWS DevOps**, Humanbrand AI — Jun 2025 – Sep 2026
-- **Founder**, [CodeKab](https://code-kab.com) — AI and automation, Islamabad
+- **Full Stack Engineer**, WiseNext Consultants, Feb 2023 to now
+- **Founder**, [CodeKab](https://code-kab.com), AI and automation studio, Oct 2020 to now. I built and run its WhatsApp booking assistant on AWS.
+- **Technical Team Lead and AWS DevOps**, Humanbrand AI (remote), Jun 2025 to Sep 2026
 
-## 🔭 What I'm doing now
+BS Computer Science, UIIT, PMAS Arid Agriculture University, 2016 to 2020. AWS Skill Builder badges are [on Credly](https://www.credly.com/users/muhammad-ayaz.dac8b06b).
 
-- Building and operating cloud infrastructure, CI/CD pipelines, and IAM-hardened workflows
-- Building multi-agent systems and LLM apps, including work on Amazon Bedrock
+## Code you can read
 
-## ⚡ Highlights
+These are samples and prototypes, not live products.
 
-**☁️ Cloud & DevOps** — AWS, Terraform, Docker, Kubernetes, CI/CD, Linux, and cloud security. Infrastructure as code for consistent environments, plus monitoring, alerting, and automated recovery.
-
-**🤖 AI systems** — LLM agents and multi-agent applications, including document analysis on Amazon Bedrock. At CodeKab I pair client projects with specialised developers trained in agentic coding, automated testing, and failure-recovery workflows.
-
-**🏅 Credentials** — AWS Skill Builder knowledge badges and Oracle MyLearn badges. Details below; [AWS badges are listed on Credly](https://www.credly.com/users/muhammad-ayaz.dac8b06b).
-
-## 🛠️ Tech stack
-
-**Cloud & DevOps**
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![GitHub Actions](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Cloud Security](https://img.shields.io/badge/Cloud%20Security-1F2937?style=for-the-badge)
-
-**Languages & frameworks**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-**Data & AI**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Amazon Bedrock](https://img.shields.io/badge/Amazon%20Bedrock-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![LLM Agents](https://img.shields.io/badge/LLM%20Agents-111827?style=for-the-badge)
-
-## 🏅 Credentials
-
-**AWS Skill Builder knowledge badges (14 assessments passed):** Cloud Essentials, Networking Core, Storage (Block/File/Object), Compute, Security Champion, Serverless, Amazon EKS, Events and Workflows, Amazon Q Developer, AI-Driven Development Lifecycle, Migration Foundations, Data Protection & Disaster Recovery. [Verify on Credly](https://www.credly.com/users/muhammad-ayaz.dac8b06b).
-
-**Oracle MyLearn badges (7):** SQL Explorer, Database Explorer, MySQL Explorer, MySQL HeatWave Explorer, Eloqua Explorer, Oracle Playbook for AI Excellence, AI for You.
-
-## 🎓 Education
-
-BSCS, UIIT, PMAS Arid Agriculture University Rawalpindi, 2016–2020.
-
-## 📌 Featured projects
-
-| Project | What it is |
+| Project | What it shows |
 | --- | --- |
-| [secure-aws-platform](https://github.com/AyazAI/secure-aws-platform) | Secure AWS reference stack in Terraform: VPC, ECS Fargate behind ALB, least-privilege IAM, KMS, CloudWatch alarms, budgets; CI with tflint, Checkov, tfsec, gitleaks |
-| [bedrock-booking-agent](https://github.com/AyazAI/bedrock-booking-agent) | AI booking assistant on FastAPI with tool calls (availability, book, cancel), RAG over notes with Chroma, and one LLM interface for Amazon Bedrock and OpenAI |
-| [k8s-gitops-observability](https://github.com/AyazAI/k8s-gitops-observability) | Kubernetes GitOps and observability: Go service deployed to kind with Helm and Argo CD (app-of-apps), kube-prometheus-stack Grafana dashboard and PrometheusRule alerts, optional Loki, EKS Terraform sketch |
-| [nextjs-saas-demo](https://github.com/AyazAI/nextjs-saas-demo) | Harborlane: multi-tenant Next.js SaaS (App Router, TypeScript, Postgres/Prisma, NextAuth, Stripe test mode, Vitest + Playwright) |
-| [streamlit-web-agents](https://github.com/AyazAI/streamlit-web-agents) | FastAPI and Streamlit service for multi-agent brand analysis on Amazon Bedrock |
-| [S3-Examples](https://github.com/AyazAI/S3-Examples) | Python helpers and tests for uploading and listing images in Amazon S3 |
+| [bedrock-booking-agent](https://github.com/AyazAI/bedrock-booking-agent) | A booking assistant that can't invent a free slot. Runs and tests without API keys. Python, FastAPI, Amazon Bedrock |
+| [k8s-gitops-observability](https://github.com/AyazAI/k8s-gitops-observability) | A Go service on a local Kubernetes cluster, with Helm, Argo CD, Prometheus and Grafana |
+| [secure-aws-platform](https://github.com/AyazAI/secure-aws-platform) | A locked-down AWS design in Terraform, with alarms and a budget |
+| [nextjs-saas-demo](https://github.com/AyazAI/nextjs-saas-demo) | A multi-tenant web app with roles, invoices and test-mode Stripe billing. Next.js, TypeScript, Postgres |
+| [upgrade-evidence](https://github.com/AyazAI/upgrade-evidence) | Checks whether a dependency update changed your results. Python |
 
-## 📫 Contact
+## Tools I use
 
-[LinkedIn](https://www.linkedin.com/in/ayazai) · [code-kab.com](https://code-kab.com)
+**Languages and web:** Python, TypeScript, JavaScript, Node.js, React, Next.js, FastAPI<br>
+**Cloud:** AWS, Terraform, Docker, Kubernetes, Linux, GitHub Actions, Prometheus, Grafana<br>
+**Data:** PostgreSQL, MySQL, MongoDB, Redis<br>
+**AI:** Amazon Bedrock, OpenAI and Claude APIs. I also use Claude Code and Cursor daily.
