@@ -4,7 +4,7 @@
 
 **Email [ayaz@code-kab.com](mailto:ayaz@code-kab.com)** with what you need. A link to the repository or issue is enough to start.
 
-[Download my CV (PDF)](Muhammad_Ayaz_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/ayazai) · [code-kab.com](https://code-kab.com)
+[LinkedIn](https://www.linkedin.com/in/ayazai) · [code-kab.com](https://code-kab.com)
 
 | You need | I can |
 | --- | --- |
