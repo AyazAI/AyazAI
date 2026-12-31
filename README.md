@@ -2,7 +2,7 @@
 
 **More than 120 pull requests merged into over 70 open-source projects**, including Symfony, WooCommerce, Mongoose, Filament, SOPS and PHPMailer.
 
-**Want to work together?** Email [ayaz.uiit3@gmail.com](mailto:ayaz.uiit3@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ayazai) · [code-kab.com](https://code-kab.com)
+**Want to work together?** Email [ayaz.uiit3@gmail.com](mailto:ayaz.uiit3@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ayazai)
 
 ## Serious bugs, now fixed
 
