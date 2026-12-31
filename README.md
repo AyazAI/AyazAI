@@ -66,23 +66,3 @@ Email [ayaz@code-kab.com](mailto:ayaz@code-kab.com) with what you need. A link t
 | **An AI agent** | Build it in Python or Node.js, with the important decisions in tested code instead of left to the model |
 
 Open to remote work. Based in Islamabad, Pakistan (UTC+5).
-
-## Experience
-
-- **Full Stack Engineer**, WiseNext Consultants, Feb 2023 to now
-- **Founder**, [CodeKab](https://code-kab.com), AI and automation studio, Oct 2020 to now. I built and run its WhatsApp booking assistant on AWS.
-- **Technical Team Lead and AWS DevOps**, Humanbrand AI (remote), Jun 2025 to Sep 2026
-
-BS Computer Science, UIIT, PMAS Arid Agriculture University, 2016 to 2020. AWS Skill Builder badges are [on Credly](https://www.credly.com/users/muhammad-ayaz.dac8b06b).
-
-## Code you can read
-
-These are samples and prototypes, not live products.
-
-| Project | What it shows |
-| --- | --- |
-| [bedrock-booking-agent](https://github.com/AyazAI/bedrock-booking-agent) | A booking assistant that can't invent a free slot. Runs and tests without API keys. Python, FastAPI, Amazon Bedrock |
-| [k8s-gitops-observability](https://github.com/AyazAI/k8s-gitops-observability) | A Go service on a local Kubernetes cluster, with Helm, Argo CD, Prometheus and Grafana |
-| [secure-aws-platform](https://github.com/AyazAI/secure-aws-platform) | A locked-down AWS design in Terraform, with alarms and a budget |
-| [nextjs-saas-demo](https://github.com/AyazAI/nextjs-saas-demo) | A multi-tenant web app with roles, invoices and test-mode Stripe billing. Next.js, TypeScript, Postgres |
-| [upgrade-evidence](https://github.com/AyazAI/upgrade-evidence) | Checks whether a dependency update changed your results. Python |
